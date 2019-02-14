@@ -1,12 +1,19 @@
-TEAM : 9
+Welcome to the TEAM_AVID wiki!
 
-TEAM NAME : TEAM AVID
+Team Name Avid
 
-TEAM MEMBER 1 : PONDURI VENKATESH (CLASS ID : 29) 
-          
-TEAM MEMBER 2 : BOINAPALLY KIRAN RAO (CLASS ID: 3)
-          
-TEAM MEMBER 3 : MAKKENA SUSHMANTH (CLASS ID: 18)
+### Team Members Names:
+ 
+
+1. Atluri Venkata Akhila Krishna  -  Class Id:1
+
+2. Kiran Rao                      -  Class Id:3
+
+3. Ponduru Venkatesh              -  Class Id:29
+
+4. Makkenna Sushmanth             -  Class Id:18
+
+### LAB ID:9
 
 ***
 
