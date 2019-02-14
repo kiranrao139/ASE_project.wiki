@@ -25,19 +25,13 @@ Team Members :
 
 The project makes use of apis such as AWS book review, OCR library. Android platform is employed to implement the application. Json is used for data passing. Java and Mysql are used for the backend development of the project. As project is based on augmented reality it makes use of tools such as Vuforia, google vision, OCR conversion. In final stage C language is used to call the data.
 
-
-
-
-
-
-
 ### Detail Design of Features (using tools) :
 
 ### Wireframes and mockups :
 
 ### Login page
 
-https://github.com/kiranrao139/ASE_project/blob/master/Documentation/login1.png
+![](https://github.com/kiranrao139/ASE_project/blob/master/Documentation/login1.png)
 
 ### Register Page
 
@@ -56,8 +50,7 @@ https://github.com/kiranrao139/ASE_project/blob/master/Documentation/login1.png
 
 Vuforia license key is generated.
 
-https://github.com/kiranrao139/ASE_project/blob/master/Documentation/increament%202/vuforialicense%20key.png
-
+![](https://github.com/kiranrao139/ASE_project/blob/master/Documentation/increament%202/vuforialicense%20key.png)
 
 The following screenshot shows that the image target data base is created in the vuforia.
 
