@@ -2,7 +2,7 @@ Welcome to the TEAM_AVID wiki!
 
 Team Name Avid
 
-Team Members Names:
+### Team Members Names:
  
 
 1. Atluri Venkata Akhila Krishna  -  Class Id:1
@@ -13,7 +13,10 @@ Team Members Names:
 
 4. Makkenna Sushmanth             -  Class Id:18
 
-LAB ID:9
+### LAB ID:9
+
+
+***
 
 
 
@@ -30,23 +33,23 @@ The basic idea of augmented reality is overlaying virtual objects on a real worl
 
 ### Project Goal And Objectives:
 
-### OVERALL GOAL: 
+### Overall goal: 
 
 The main goal of our project is to provide the details(price of the book,edition,author of the book,title of the book etc) of any book when we scan its ISBN number 
 
-### SPECIFIC OBJECTIVES: 
+### Specific objectives: 
 
 The main aim of our project is to give accurate information about the books who are passionate in reading them just by scanning ISBN number which is present on every single book and to furnish the details of author of the book,title of the book,edition of the book, price of book,interesting facts,related books etc. This can be done using augmented reality.For example,if  anyone who is travelling in a plane  who is reading a novel,and if we want to know the title and other details of the book without disturbing him/her then its very easy by using this application  because if we just scan the ISBN number of that book,the details will be in our hands and we can go through the e book at that instant of time.
 
-### SPECIFIC FEATURES:
+### Specific features:
 
  The project focus on the outcome such as author, edition, price, summary of the book which is scanned by the user. Initially the book is kept in front the camera and the book is scanned by it. During the process of scanning, the alphabets on the book and ISBN code are converted into text format using vuforia(unity 3d). As the application is designed on the android platform, the text which is converted using vuforia is fed to the android application. The application sends and receives data of the book that is scanned from OCR(Optional Character Recognition) library. The text information is again fed to AWS book review api and information is received from the api which consists of price, edition, author and also costumer reviews of the book. Thus, the detailed information of the book is displayed on the screen of the application.
 
-### SIGNIFICANCE:
+### Significance:
 
  Augmented reality in education will soon affect the conventional learning process. AR has the potential to change location and timing of studying, to introduce new and additional ways and methods.By using this application we can save a lot of time for searching a book and it is flexible to know the brief description of the book. Sometimes we don’t have any idea about the details of the book, then we can use this application very flexibly.The main significance is its very reliable and time saving.Some people spend too much time to know the details of the book by surfing various websites,so to avoid that we can go with this application. 
 
-### PROJECT PLAN:
+### Project plan:
 
 ### First iteration:
 
@@ -66,9 +69,9 @@ Akhila:25%
 
 Kiran:25%
 
-![](https://github.com/team-9-avid/TEAM_AVID/blob/master/DOCUMENTATION/first%20increment%20bd.png)
+![](https://github.com/kiranrao139/ASE_project/blob/master/Documentation/first%20increment%20bd.png)
 
-![](https://github.com/team-9-avid/TEAM_AVID/blob/master/DOCUMENTATION/MILESTONES.png)
+![](https://github.com/kiranrao139/ASE_project/blob/master/Documentation/MILESTONES.png)
 
 ### First increment report:
 
@@ -78,27 +81,27 @@ The project makes use of apis such as AWS book review, OCR library. Android plat
 
 ### Rough idea of our project:
 
-![](https://github.com/team-9-avid/TEAM_AVID/blob/master/DOCUMENTATION/Rough%20Idea.jpeg)
+![](https://github.com/kiranrao139/ASE_project/blob/master/Documentation/Rough%20Idea.jpeg)
 
 ### Wireframes:
 
-![](https://github.com/team-9-avid/TEAM_AVID/blob/master/DOCUMENTATION/wireframe1.png)
+![](https://github.com/kiranrao139/ASE_project/blob/master/Documentation/wireframe1.png)
 
-![](https://github.com/team-9-avid/TEAM_AVID/blob/master/DOCUMENTATION/wireframe2.png)
+![](https://github.com/kiranrao139/ASE_project/blob/master/Documentation/wireframe2.png)
 
-![](https://github.com/team-9-avid/TEAM_AVID/blob/master/DOCUMENTATION/wireframe3.png)
+![](https://github.com/kiranrao139/ASE_project/blob/master/Documentation/wireframe3.png)
 
 ### Wireframes for login and register:
 
 In this we need to give login details to login otherwise,if we have to signup
 
-![](https://github.com/team-9-avid/TEAM_AVID/blob/master/DOCUMENTATION/login1.png)
+![](https://github.com/kiranrao139/ASE_project/blob/master/Documentation/login1.png)
 
-![](https://github.com/team-9-avid/TEAM_AVID/blob/master/DOCUMENTATION/register1.png)
+![](https://github.com/kiranrao139/ASE_project/blob/master/Documentation/register1.png)
 
 ### Architectural Diagram:
 
-![](https://github.com/team-9-avid/TEAM_AVID/blob/master/DOCUMENTATION/ase%20(1).png)
+![](https://github.com/kiranrao139/ASE_project/blob/master/Documentation/ase%20(1).png)
 
 ### Testing:
 
